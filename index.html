@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.8.0/fonts/remixicon.css"
+    rel="stylesheet"/>
+
+</head>
+<body>
+    <div id="top">               <!--top panel-->
+        <h1 id="logo">Figma Old</h1>                          
+        <button id="a">Add Rectangle</button>    
+        <button id="b">Add Text</button>        
+        <button id="c"><i class="ri-save-fill"></i>Save</button>
+        <button id="d">Export JSON</button>
+        <button id="e">Export HTML</button>
+    </div> 
+    
+    <div id="left">              <!-- left panel -->
+       <h2>Layers</h2>
+       <div id="layer_move">          
+        <button id="f"><i class="ri-arrow-up-fill"></i> Move Up</button>
+        <button id="g"><i class="ri-arrow-down-long-fill"></i> Move Down</button>
+       </div>
+       <div id="layer_container">
+
+       </div>
+    </div> 
+
+    <div id="center">            <!-- center canvas -->
+       <div class="box">
+        <div class="resize ne"></div>
+        <div class="resize nw"></div>     <!-- box ko ka size ko badal ska -->
+        <div class="resize se"></div>
+        <div class="resize sw"></div>
+       </div> 
+
+      <div id="textTemplate" class="write box" style="display:none;">
+      <div class="text-content" contenteditable="true"></div>.   <!--ya text wala part hai jis per text lekana hai or ya hide ho ga paha la -->
+      <div class="resize ne"></div>
+      <div class="resize nw"></div>
+      <div class="resize se"></div>
+      <div class="resize sw"></div>
+     </div>
+  </div> 
+   
+    <div id="right">             <!-- right panel -->
+        <h2 id="prot">Properties</h2>
+        <div id="x-axis"> 
+            <label for="x">x-axis :</label>                <!-- x- axis  box -->
+            <input type="number" id="x" value="200">
+        </div>
+       
+        <div id="y-axis"> 
+            <label for="y">y-axis :</label>                <!-- y-axis box -->
+            <input type="number" id="y" value="200">
+        </div>
+
+        <div id="width"> 
+            <label for="wdt">Width :</label>                <!-- width box -->
+            <input type="number" id="wdt" value="200">
+        </div>
+        
+        <div id="height">
+            <label for="hgt">Height :</label>               <!-- height box -->
+            <input type="number" id="hgt" value="200">
+        </div>
+        
+        <div id="color">
+            <label for="clo">Background Color :</label>     <!-- color wala box -->
+            <input type="color" id="clo" value="red">
+        </div>
+        <div id="text-color">
+            <label for="txtcl">text Color :</label>     <!-- color wala box -->
+            <input type="color" id="txtcl" value="red">
+        </div>
+
+        <h4><ul>Delete: use keyboard key</ul></h4>
+        
+    </div> 
+    <script src="script.js"></script>
+</body>
+</html>
